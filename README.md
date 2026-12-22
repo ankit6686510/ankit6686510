@@ -54,5 +54,6 @@ July 2024 – Aug 2024
   <a href="https://ankit6686510.github.io/AnkitJha/">Website</a> •
   <a href="https://www.linkedin.com/in/ankiitjhaa/">LinkedIn</a> •
   <a href="https://x.com/ankiitjhaa">X</a> •
-  <a href="https://topmate.io/ankiitjhaa">Topmate</a>
+  <a href="https://topmate.io/ankiitjhaa">Topmate</a> •
+  <a href="https://ankitwave482.gumroad.com/">Gumroad</a>
 </div>
