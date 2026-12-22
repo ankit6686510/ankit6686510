@@ -3,7 +3,7 @@
 
 ## About Me
 
-Product Solution Engineer at Juspay focused on building scalable web applications and solving real-world technical problems.
+Product Solution Engineer at Juspay, based in Bengaluru. I work on enterprise payment integrations, APIs and merchant onboarding across MENA, Southeast Asia and APAC, and write about payments and product engineering as [@ankiitjhaa](https://x.com/ankiitjhaa).
 
 - Managing payment infrastructure for international merchants
 - Ensuring reliable payment operations
@@ -51,6 +51,8 @@ July 2024 – Aug 2024
 
 <div align="center">
   <a href="mailto:ankit6686510@gmail.com">Email</a> •
+  <a href="https://ankit6686510.github.io/AnkitJha/">Website</a> •
   <a href="https://www.linkedin.com/in/ankiitjhaa/">LinkedIn</a> •
-  <a href="https://ankit6686510.github.io/AnkitJha/">Portfolio</a>
+  <a href="https://x.com/ankiitjhaa">X</a> •
+  <a href="https://topmate.io/ankiitjhaa">Topmate</a>
 </div>
